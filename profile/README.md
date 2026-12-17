@@ -6,11 +6,11 @@ Open-source tools, recipes, benchmarks and models for running inference on your 
 - **Hugging Face:** [huggingface.co/shardiolabs](https://huggingface.co/shardiolabs)
 - **Commercial mesh:** [shardio.ai](https://shardio.ai)
 
-## What lives here
+## Repositories & artifacts
 
-- **[Projects](https://labs.shardio.ai/projects)** — Open-source inference software for hardware you control, starting with **[Shardio Keystone](https://labs.shardio.ai/projects/keystone)** (Apache-2.0 local inference controller, formerly CapyCTL).
-- **[Recipes](https://labs.shardio.ai/recipes)** — Serving setups for open models, pinned to an engine version and a class of hardware.
-- **[Benchmarks](https://labs.shardio.ai/benchmarks)** — Throughput, latency and memory measurements published with the recipe that produced them.
-- **[Models](https://labs.shardio.ai/models)** — Open-weight releases, each under its own license.
+- **[`shardiolabs/keystone`](https://github.com/shardiolabs/keystone)** — Shardio Keystone: Apache-2.0 local inference controller for running open models on your own GPUs behind one OpenAI-compatible endpoint (formerly CapyCTL).
+- **[`shardiolabs/recipes`](https://github.com/shardiolabs/recipes)** — Measured serving recipes for open models, pinned to an engine version and a class of hardware.
+- **[Models on Hugging Face](https://huggingface.co/shardiolabs/models)** — Open-weight models and quantizations released by Shardio Labs, each under its own license.
+- **[Benchmarks](https://huggingface.co/spaces/shardiolabs/benchmarks)** ([dataset](https://huggingface.co/datasets/shardiolabs/bench-results)) — Throughput, latency and memory measurements published with the recipe that produced them.
 
 *Shardio Labs is the open-source home. The commercial public inference mesh is separate at [shardio.ai](https://shardio.ai).*
